@@ -33,7 +33,7 @@ const Seo = ({
 }: SeoProps) => {
   const url = `${siteConfig.url}${path}`;
   const fullTitle =
-    path === "/" ? `${siteConfig.name} — Software Engineer` : `${title} | ${siteConfig.name}`;
+    path === "/" ? `${siteConfig.name} — Web Developer` : `${title} | ${siteConfig.name}`;
   const ogImage = (image ?? siteConfig.ogImage).startsWith("http")
     ? (image ?? siteConfig.ogImage)
     : `${siteConfig.url}${image ?? siteConfig.ogImage}`;
@@ -51,7 +51,7 @@ const Seo = ({
           name: siteConfig.name,
           url: siteConfig.url,
           image: ogImage,
-          jobTitle: "Software Engineer",
+          jobTitle: "Web Developer",
           sameAs: [
             "https://www.linkedin.com/in/biagiarchiefz",
             "https://github.com/Biagiarchiefz",

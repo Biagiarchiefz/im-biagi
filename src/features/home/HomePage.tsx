@@ -32,7 +32,7 @@ const HomePage = () => {
       <Seo
         title="Home"
         path="/"
-        description="Portfolio Biagi Archie Fais — Software Engineer asal Indonesia yang membangun aplikasi web end-to-end dengan React, TypeScript, dan Node.js. Lihat proyek & pengalaman terbaru."
+        description="Portfolio Biagi Archie Fais — mahasiswa Informatika & Web Developer asal Indonesia yang belajar membangun aplikasi web end-to-end dengan React, TypeScript, dan Node.js. Lihat proyek & pengalaman terbaru."
       />
       <div className="bg-[#141414]">
         {/* section 1 profile */}
@@ -60,12 +60,13 @@ const HomePage = () => {
                 {...fadeIn}
                 className="text-[30px] md:text-[100px] relative font-bold leading-[110.2%]"
               >
-                Biagi Archie Fais, <br /> Software Engineer
+                Biagi Archie Fais, <br /> Web Developer
               </motion.h1>
               <p className="text-[13px] md:text-xl max-w-[547px]">
-                Software Engineer based in Indonesia, building web applications
-                end-to-end — from polished interfaces to the APIs and databases
-                behind them. Open for frontend, backend, and full-stack roles.
+                Informatics student and aspiring full-stack developer from
+                Indonesia. I learn by building web apps end-to-end — from clean
+                interfaces to the APIs and databases behind them. Open to
+                internships and junior roles.
               </p>
 
               <div className="flex items-center gap-3 md:gap-5 mt-3 md:mt-8">
@@ -139,10 +140,11 @@ const HomePage = () => {
             </ClientOnly>
             <div className="text-[#EDF0F7] px-[20px] w-[360px] md:w-[743px] flex flex-col gap-8 mt-5 text-[13px] md:text-lg">
               <p className="">
-                I’m a Software Engineer and an undergraduate student at Pasundan
-                University. I build web applications end-to-end — owning a
-                feature from the interface people see down to the API and data
-                layer behind it.
+                I’m an Informatics Engineering student at Pasundan University
+                and an aspiring full-stack developer. Through personal and
+                academic projects, I build web applications end-to-end —
+                from the interface people see down to the API and data layer
+                behind it.
               </p>
               <p>
                 On the interface side, I work with React, Next.js, TypeScript,

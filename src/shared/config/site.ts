@@ -11,9 +11,9 @@ export const siteConfig = {
   /** domain utama (kanonik). Domain kedua (vercel.app) di-301-redirect ke sini via vercel.json */
   url: "https://biagi.kodingin.id",
   description:
-    "Portfolio Biagi Archie Fais — Software Engineer asal Indonesia yang membangun aplikasi web end-to-end dengan React, TypeScript, dan Node.js. Lihat proyek, pengalaman, dan hubungi saya untuk kolaborasi.",
+    "Portfolio Biagi Archie Fais — mahasiswa Informatika & Web Developer asal Indonesia yang belajar membangun aplikasi web end-to-end dengan React, TypeScript, dan Node.js. Lihat proyek, pengalaman, dan hubungi saya untuk kolaborasi.",
   keywords:
-    "Biagi Archie Fais, Software Engineer, Full Stack Developer, React Developer, Node.js Developer, Web Developer Indonesia, TypeScript, Tailwind CSS, Portfolio",
+    "Biagi Archie Fais, Web Developer, Junior Full Stack Developer, React Developer, Node.js Developer, Web Developer Indonesia, TypeScript, Tailwind CSS, Portfolio",
   /** taruh gambar 1200×630 px di folder public/ dengan nama ini */
   ogImage: "/og-image.jpg",
   locale: "id_ID",
