@@ -1,8 +1,8 @@
 
 import thingDone from "@/assets/img/thingsDone.webp?w=900&format=webp&quality=80";
 import thingDoneSrcSet from "@/assets/img/thingsDone.webp?w=400;773;900&format=webp&quality=80&as=srcset";
-import ProjectSection from "@/features/projects/components/ProjectSection";
-import { projects } from "@/features/projects/data/projects";
+import ProjectFolderStack from "@/features/projects/components/ProjectFolderStack";
+import { projectFolders } from "@/features/projects/data/projectFolders";
 import Interested from "@/shared/components/Interested";
 import PageTransition from "@/shared/components/PageTransition";
 import Reveal from "@/shared/components/Reveal";
@@ -36,13 +36,9 @@ const ProjectPage = () => {
         </Reveal>
 
         {/* Projects List */}
-        <div className="space-y-6 md:space-y-0">
-          {projects.map((project) => (
-            <Reveal key={project.id}>
-              <ProjectSection project={project} />
-            </Reveal>
-          ))}
-        </div>
+        <Reveal className="mt-12 md:mt-24">
+          <ProjectFolderStack folders={projectFolders} />
+        </Reveal>
       </div>
 
       <Reveal>
