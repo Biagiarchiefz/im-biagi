@@ -20,6 +20,8 @@ import { fadeIn } from "@/shared/animations/variants";
 import PageTransition from "@/shared/components/PageTransition";
 import Reveal from "@/shared/components/Reveal";
 import Seo from "@/shared/components/Seo";
+import { useLanguage } from "@/shared/i18n/useLanguage";
+import { homeContent } from "./data/content";
 
 // below-the-fold interactive canvas widget — split out of the initial bundle
 const AsciiPortrait = lazy(
@@ -27,6 +29,8 @@ const AsciiPortrait = lazy(
 );
 
 const HomePage = () => {
+  const t = homeContent[useLanguage().lang];
+
   return (
     <PageTransition>
       <Seo
@@ -60,19 +64,16 @@ const HomePage = () => {
                 {...fadeIn}
                 className="text-[30px] md:text-[100px] relative font-bold leading-[110.2%]"
               >
-                Biagi Archie Fais, <br /> Web Developer
+                Biagi Archie Fais, <br /> {t.heroTitle}
               </motion.h1>
               <p className="text-[13px] md:text-xl max-w-[547px]">
-                Informatics student and aspiring full-stack developer from
-                Indonesia. I learn by building web apps end-to-end — from clean
-                interfaces to the APIs and databases behind them. Open to
-                internships and junior roles.
+                {t.heroIntro}
               </p>
 
               <div className="flex items-center gap-3 md:gap-5 mt-3 md:mt-8">
                 <Link to="/contact">
                   <div className="text-[13px] md:text-lg group px-2 py-1 md:px-3 md:py-2 rounded-full flex items-center gap-1 md:gap-3 border shadow-lg hover:shadow-xl hover:icon hover:cursor-p">
-                    Let`s talk
+                    {t.heroCta}
                     <div className="p-1 rounded-full border">
                       <MoveRight className="w-4 h-4 md:w-5 md:h-5 group-active:-rotate-45 md:group-hover:-rotate-45 transition-all duration-300 ease-in-out" />
                     </div>
@@ -139,28 +140,9 @@ const HomePage = () => {
               )}
             </ClientOnly>
             <div className="text-[#EDF0F7] px-[20px] w-[360px] md:w-[743px] flex flex-col gap-8 mt-5 text-[13px] md:text-lg">
-              <p className="">
-                I’m an Informatics Engineering student at Pasundan University
-                and an aspiring full-stack developer. Through personal and
-                academic projects, I build web applications end-to-end —
-                from the interface people see down to the API and data layer
-                behind it.
-              </p>
-              <p>
-                On the interface side, I work with React, Next.js, TypeScript,
-                and Tailwind CSS. On the server side, I build REST APIs with
-                Node.js and Express, backed by databases like PostgreSQL, MySQL,
-                and Supabase with Prisma as the ORM. Git, GitHub, and Figma
-                round out my day-to-day workflow, from version control to design
-                handoff.
-              </p>
-              <p>
-                I care about products that feel good to use and about the
-                systems that make them work. I’m always excited to learn new
-                technologies and collaborate on creative, impactful projects —
-                whether the role calls for frontend, backend, or full-stack
-                work.
-              </p>
+              {t.about.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
             </div>
           </div>
         </Reveal>

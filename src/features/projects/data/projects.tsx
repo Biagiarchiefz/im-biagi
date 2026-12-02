@@ -17,8 +17,10 @@ export const projects: Project[] = [
   {
     id: 1,
     name: "TuneTrack",
-    description:
-      "This is a music-themed website I built using PHP and MySQL. It features an admin page where data such as songs, artists, and podcasts can be easily managed through CRUD operations. This project helped me understand how to connect front-end interfaces with databases.",
+    description: {
+      en: "This is a music-themed website I built using PHP and MySQL. It features an admin page where data such as songs, artists, and podcasts can be easily managed through CRUD operations. This project helped me understand how to connect front-end interfaces with databases.",
+      id: "Website bertema musik yang saya bangun dengan PHP dan MySQL. Website ini memiliki halaman admin untuk mengelola data lagu, artis, dan podcast melalui operasi CRUD. Proyek ini membantu saya memahami cara menghubungkan antarmuka front-end dengan database.",
+    },
     technologies: ["Php", "MySQL"],
     github: "https://github.com/Biagiarchiefz/pw2024_tubes_233040006",
     liveDemo: "/livedemonotfound",
@@ -30,8 +32,10 @@ export const projects: Project[] = [
   {
     id: 2,
     name: "Personal Website V1",
-    description:
-      "My first personal website built with HTML, CSS, and JavaScript — a simple project that helped me learn the basics of building and styling web pages.",
+    description: {
+      en: "My first personal website built with HTML, CSS, and JavaScript — a simple project that helped me learn the basics of building and styling web pages.",
+      id: "Website pribadi pertama saya yang dibuat dengan HTML, CSS, dan JavaScript — proyek sederhana yang membantu saya mempelajari dasar-dasar membangun dan mendesain halaman web.",
+    },
     technologies: ["Html", "Css", "JavaScript"],
     github: "https://github.com/Biagiarchiefz/portfolio-v1",
     liveDemo: "https://biagiarchiefz.github.io/portfolio-v1/",
@@ -43,14 +47,16 @@ export const projects: Project[] = [
   {
     id: 3,
     name: "TerraPlant",
-    description:
-      "Terraplant is a web-based e-commerce application focused on selling ornamental plants, including both indoor and outdoor varieties. The application is developed using a full-stack MERN architecture (MongoDB, Express.js, React.js, and Node.js) and leverages Prisma as an ORM to efficiently and systematically manage and integrate the database.",
+    description: {
+      en: "Terraplant is a web-based e-commerce application focused on selling ornamental plants, including both indoor and outdoor varieties. The application is developed using a full-stack MERN architecture (MongoDB, Express.js, React.js, and Node.js) and uses Prisma as the ORM to work with the database.",
+      id: "TerraPlant adalah aplikasi e-commerce berbasis web yang berfokus pada penjualan tanaman hias, baik indoor maupun outdoor. Aplikasi ini dikembangkan dengan arsitektur full-stack MERN (MongoDB, Express.js, React.js, dan Node.js) dan menggunakan Prisma sebagai ORM untuk mengelola database.",
+    },
     technologies: [
       "React",
       "Tailwind",
       "Node js",
       "Express",
-      "MonggoDB",
+      "MongoDB",
       "Prisma",
     ],
     github: "https://github.com/Biagiarchiefz/terraplant-be",
@@ -63,8 +69,10 @@ export const projects: Project[] = [
   {
     id: 4,
     name: "FloodPredict",
-    description:
-      "FloodPredict is a flood prediction web application powered by Machine Learning, developed to estimate flood risk based on environmental data. The project uses React and Tailwind CSS to deliver a modern, responsive, and user-friendly interface, while Python with Flask serves as the backend API that integrates the Machine Learning model into the application. Users can input the required parameters, which are then sent to the Flask API for processing by the Machine Learning model. The prediction results are displayed in real time through the web interface, allowing users to quickly understand the estimated flood risk. Through this project, I gained hands-on experience in the complete Machine Learning workflow, including data preprocessing, algorithm selection, model evaluation using regression metrics, and deploying the trained model into a web application for real-world use.",
+    description: {
+      en: "FloodPredict is a flood prediction web application powered by Machine Learning, developed to estimate flood risk based on environmental data. The project uses React and Tailwind CSS to deliver a modern, responsive, and user-friendly interface, while Python with Flask serves as the backend API that integrates the Machine Learning model into the application. Users can input the required parameters, which are then sent to the Flask API for processing by the Machine Learning model. The prediction results are displayed in real time through the web interface, allowing users to quickly understand the estimated flood risk. Through this project, I learned the core steps of a Machine Learning workflow — data preprocessing, choosing an algorithm, and evaluating the model with regression metrics — and how to serve a trained model through a web application.",
+      id: "FloodPredict adalah aplikasi web prediksi banjir berbasis Machine Learning yang dikembangkan untuk memperkirakan risiko banjir berdasarkan data lingkungan. Proyek ini menggunakan React dan Tailwind CSS untuk antarmuka yang modern, responsif, dan mudah digunakan, sementara Python dengan Flask berperan sebagai backend API yang mengintegrasikan model Machine Learning ke dalam aplikasi. Pengguna memasukkan parameter yang dibutuhkan, lalu data tersebut dikirim ke API Flask untuk diproses oleh model. Hasil prediksi langsung ditampilkan di antarmuka web, sehingga pengguna dapat dengan cepat memahami perkiraan risiko banjir. Lewat proyek ini, saya mempelajari langkah-langkah inti dalam alur kerja Machine Learning — preprocessing data, memilih algoritma, dan mengevaluasi model dengan metrik regresi — serta cara menyajikan model yang sudah dilatih melalui aplikasi web.",
+    },
     technologies: ["React", "Tailwind", "Python", "Flask"],
     github: "https://github.com/Biagiarchiefz/flood-prediction-app",
     liveDemo: "https://floodpredict-app.vercel.app/",
@@ -76,8 +84,10 @@ export const projects: Project[] = [
   {
     id: 5,
     name: "Kiddo",
-    description:
-      "Kiddo is a web-based learning platform developed for a programming competition, where it was awarded 2nd Place. The platform is designed to support home tutoring by simplifying the learning process for both teachers and students. Teachers can easily create and manage learning materials, as well as design interactive quizzes, while students can access the materials, complete quizzes, and monitor their progress through a leaderboard that encourages motivation and healthy competition. The application was built using React.js and Tailwind CSS to provide a modern, responsive, and intuitive user experience. Supabase was used as the backend service to handle authentication, database management, and real-time data synchronization. Through this project, I gained practical experience in designing an interactive educational platform, implementing role-based features for teachers and students, integrating backend services with Supabase, and building a user experience that promotes engagement through gamification.",
+    description: {
+      en: "Kiddo is a web-based learning platform developed for a programming competition, where it was awarded 2nd Place. The platform is designed to support home tutoring by simplifying the learning process for both teachers and students. Teachers can easily create and manage learning materials, as well as design interactive quizzes, while students can access the materials, complete quizzes, and monitor their progress through a leaderboard that encourages motivation and healthy competition. The application was built using React.js and Tailwind CSS to provide a modern, responsive, and intuitive user experience. Supabase was used as the backend service to handle authentication, database management, and real-time data synchronization. Through this project, I gained practical experience in designing an interactive educational platform, implementing role-based features for teachers and students, integrating backend services with Supabase, and building a user experience that promotes engagement through gamification.",
+      id: "Kiddo adalah platform pembelajaran berbasis web yang dikembangkan untuk sebuah lomba pemrograman dan berhasil meraih Juara 2. Platform ini dirancang untuk mendukung les privat dengan mempermudah proses belajar bagi guru maupun siswa. Guru dapat membuat dan mengelola materi pembelajaran serta menyusun kuis interaktif, sedangkan siswa dapat mengakses materi, mengerjakan kuis, dan memantau perkembangan mereka melalui leaderboard yang mendorong motivasi dan kompetisi yang sehat. Aplikasi ini dibangun dengan React.js dan Tailwind CSS untuk menghadirkan antarmuka yang modern, responsif, dan intuitif. Supabase digunakan sebagai layanan backend untuk autentikasi, pengelolaan database, dan sinkronisasi data secara real-time. Lewat proyek ini, saya mendapatkan pengalaman praktis dalam merancang platform edukasi yang interaktif, menerapkan fitur berbasis peran untuk guru dan siswa, mengintegrasikan layanan backend dengan Supabase, serta membangun pengalaman pengguna yang mendorong keterlibatan melalui gamifikasi.",
+    },
     technologies: ["React", "Tailwind", "Supabase"],
     github: "https://github.com/Biagiarchiefz/kiddo",
     liveDemo: "https://kiddo-sepia.vercel.app/",

@@ -1,7 +1,9 @@
+import type { Localized } from "@/shared/i18n/types";
+
 export interface Project {
   id: number;
   name: string;
-  description: string;
+  description: Localized;
   technologies: string[];
   github: string;
   liveDemo: string;

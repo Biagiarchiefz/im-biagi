@@ -1,20 +1,7 @@
 import type { nav } from "@/shared/types/nav";
 
 export const navList: nav[] = [
-    {
-      name: "Home",
-      path: "/"
-    },
-     {
-      name: "Project",
-      path: "/projects"
-    },
-     {
-      name: "Experience",
-      path: "/experience"
-    },
-     {
-      name: "Contact",
-      path: "/contact"
-    },
-  ]
+  { name: { en: "Home", id: "Beranda" }, path: "/" },
+  { name: { en: "Projects", id: "Proyek" }, path: "/projects" },
+  { name: { en: "Contact", id: "Kontak" }, path: "/contact" },
+];

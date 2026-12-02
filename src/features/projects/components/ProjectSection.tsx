@@ -1,9 +1,13 @@
 import { Github, TvMinimalPlay } from "lucide-react";
 import { Link } from "react-router";
 import type { Project } from "@/features/projects/types/projects";
+import { useLanguage } from "@/shared/i18n/useLanguage";
 
 
 const ProjectSection = ({ project }: { project: Project }) => {
+  const { lang } = useLanguage();
+  const label = lang === "id" ? "Proyek" : "Project";
+
   return (
     <>
       {project.id % 2 === 0 ? (
@@ -12,12 +16,12 @@ const ProjectSection = ({ project }: { project: Project }) => {
           <div className="hidden text-[#EDF0F7] md:flex mt-25 relative">
             <div className="flex flex-col gap-1 pt-5 items-end w-full py-10">
               <h3 className="font-semibold text-[#7E62F3]">
-                Project 0{project.id}
+                {label} 0{project.id}
               </h3>
               <h2 className="text-3xl font-bold">{project.name}</h2>
               <div className="md:max-w-[500px] md:w-[500px] z-10 py-5 px-4 mt-3 rounded-[5px] bg-[#EDF0F7]/10 backdrop-blur-lg shadow-lg border-r-4 border-r-[#7E62F3] ">
                 <p className="line-clamp-5 leading-relaxed min-h-[100px]">
-                  {project.description}
+                  {project.description[lang]}
                 </p>
               </div>
               <p className="md:max-w-[430px]">
@@ -68,11 +72,11 @@ const ProjectSection = ({ project }: { project: Project }) => {
               {/* Glass overlay */}
               <div className="absolute inset-0 bg-[#141414]/80 backdrop-blur-md group-active:opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none">
                 <h3 className="font-semibold text-[#7E62F3]">
-                  Project 0{project.id}
+                  {label} 0{project.id}
                 </h3>
                 <h2 className="text-2xl font-bold">{project.name}</h2>
                 <p className="text-sm line-clamp-2 leading-relaxed">
-                  {project.description}
+                  {project.description[lang]}
                 </p>
                 {/* <p className="text-xs">
                   {project.technologies.map((tech) => ` [${tech}]`)}
@@ -94,12 +98,12 @@ const ProjectSection = ({ project }: { project: Project }) => {
           <div className="hidden text-[#EDF0F7] md:flex mt-25 relative">
             <div className="flex flex-col gap-1 pt-5 w-full py-10 ">
               <h3 className="font-semibold text-[#7E62F3]">
-                Project 0{project.id}
+                {label} 0{project.id}
               </h3>
               <h2 className="text-3xl font-bold">{project.name}</h2>
               <div className="md:max-w-[500px] md:w-[500px] z-10 py-5 px-4 mt-3 rounded-[5px] bg-[#EDF0F7]/10 backdrop-blur-lg shadow-lg border-l-4 border-l-[#7E62F3] ">
                 <p className="line-clamp-5 leading-relaxed min-h-[100px]">
-                  {project.description}
+                  {project.description[lang]}
                 </p>
               </div>
               <p className="max-w-[430px]">
@@ -150,11 +154,11 @@ const ProjectSection = ({ project }: { project: Project }) => {
               {/* Glass overlay */}
               <div className="absolute inset-0 bg-[#141414]/80 backdrop-blur-md group-active:opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none">
                 <h3 className="font-semibold text-[#7E62F3]">
-                  Project 0{project.id}
+                  {label} 0{project.id}
                 </h3>
                 <h2 className="text-2xl font-bold">{project.name}</h2>
                 <p className="text-sm line-clamp-2 leading-relaxed">
-                  {project.description}
+                  {project.description[lang]}
                 </p>
                 {/* <p className="text-xs">
                   {project.technologies.map((tech) => ` [${tech}]`)}

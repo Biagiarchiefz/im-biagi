@@ -1,6 +1,9 @@
 import { Link } from "react-router";
+import { useLanguage } from "@/shared/i18n/useLanguage";
 
 const Footer = () => {
+  const { lang } = useLanguage();
+
   return (
     // <div className="bg-[#7E62F3] text-[#EDF0F7] p-[50px]">
     //   <div className="flex flex-col gap-8">
@@ -56,7 +59,7 @@ const Footer = () => {
 
         {/* Email Heading */}
         <h1 className="text-2xl md:text-4xl lg:text-5xl font-bold max-w-full md:max-w-[579px] leading-tight">
-          Get in Touch with Me{" "}
+          {lang === "id" ? "Hubungi Saya di" : "Get in Touch with Me"}{" "}
           <a
             href="mailto:biagiiarchie@gmail.com"
             className=""

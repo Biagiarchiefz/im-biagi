@@ -6,7 +6,8 @@
       "has": [{ "type": "host", "value": "biagiarchiefz.vercel.app" }],
       "destination": "https://biagi.kodingin.id/$1",
       "permanent": true
-    }
+    },
+    { "source": "/experience", "destination": "/", "permanent": true }
   ],
   "rewrites": [{ "source": "/((?!assets/|.*\\..*).*)", "destination": "/index.html" }]
 }

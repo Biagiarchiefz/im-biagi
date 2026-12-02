@@ -3,8 +3,11 @@ import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Link, useLocation } from "react-router";
 import { navList } from "../data/navLink";
+import LanguageSwitcher from "./LanguageSwitcher";
+import { useLanguage } from "@/shared/i18n/useLanguage";
 
 const Navbar = () => {
+  const { lang } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
@@ -58,7 +61,7 @@ const Navbar = () => {
             </div>
 
             {/*     Desktop Nav      */}
-            <div className="hidden md:flex space-x-4">
+            <div className="hidden md:flex items-center space-x-4">
               {navList.map((item, index) => (
                 <Link
                   key={index}
@@ -74,14 +77,16 @@ const Navbar = () => {
                 : "before:w-0 hover:before:w-full"
             }`}
                 >
-                  {item.name}
+                  {item.name[lang]}
                 </Link>
               ))}
+              <LanguageSwitcher className="ml-2" />
             </div>
 
             {/*     Mobile menu button   */}
-            <div className="md:hidden flex gap-4">
-              <button onClick={() => setIsMenuOpen(true)}>
+            <div className="md:hidden flex items-center gap-4">
+              <LanguageSwitcher />
+              <button onClick={() => setIsMenuOpen(true)} aria-label="Menu">
                 <Menu />
               </button>
             </div>
@@ -113,7 +118,7 @@ const Navbar = () => {
             }`}
             onClick={() => setIsMenuOpen(false)}
           >
-            {item.name}
+            {item.name[lang]}
           </Link>
         ))}
       </div>

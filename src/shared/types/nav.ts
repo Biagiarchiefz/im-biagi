@@ -1,4 +1,6 @@
+import type { Localized } from "@/shared/i18n/types";
+
 export interface nav {
-  name: string;
-  path: string
+  name: Localized;
+  path: string;
 }

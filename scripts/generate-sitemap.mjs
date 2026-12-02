@@ -14,7 +14,6 @@ const PROJECT_IDS = [1, 2, 3, 4, 5];
 const staticRoutes = [
   ["/", "monthly", "1.0"],
   ["/projects", "monthly", "0.9"],
-  ["/experience", "monthly", "0.8"],
   ["/contact", "yearly", "0.7"],
 ];
 

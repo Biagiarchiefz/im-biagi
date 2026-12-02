@@ -4,8 +4,32 @@ import { Mail, MapPinned, PhoneCall } from "lucide-react";
 import PageTransition from "@/shared/components/PageTransition";
 import Reveal from "@/shared/components/Reveal";
 import Seo from "@/shared/components/Seo";
+import { useLanguage } from "@/shared/i18n/useLanguage";
+import type { Localized } from "@/shared/i18n/types";
+
+const content: Localized<{
+  call: string;
+  email: string;
+  location: string;
+  cta: string;
+}> = {
+  en: {
+    call: "Call or Message",
+    email: "Email",
+    location: "Location",
+    cta: "Let's work together!",
+  },
+  id: {
+    call: "Telepon atau Pesan",
+    email: "Email",
+    location: "Lokasi",
+    cta: "Mari bekerja sama!",
+  },
+};
 
 const ContactPage = () => {
+  const t = content[useLanguage().lang];
+
   return (
 
     <PageTransition>
@@ -44,7 +68,7 @@ const ContactPage = () => {
                   href="tel:+62812497463332"
                   className="text-lg md:text-xl active:text-[#7E62F3] transition-colors"
                 >
-                  Call or Message
+                  {t.call}
                 </a>
               </h3>
               081249746332
@@ -55,7 +79,7 @@ const ContactPage = () => {
           <Reveal className="flex-1" delay={0.1}>
             <div className="flex flex-col gap-2 items-center p-6 md:p-8 w-full bg-white/5 md:bg-transparent rounded-lg md:rounded-none backdrop-blur-sm md:backdrop-blur-none">
               <Mail size={30} className="text-[#7E62F3] md:size-[35px]" />
-              <h3 className="text-xl md:text-2xl font-semibold">Email</h3>
+              <h3 className="text-xl md:text-2xl font-semibold">{t.email}</h3>
               <a
                 href="mailto:biagiiarchie@gmail.com"
                 className="text-lg md:text-xl active:text-[#7E62F3] transition-colors break-all text-center"
@@ -69,7 +93,7 @@ const ContactPage = () => {
           <Reveal className="flex-1" delay={0.2}>
             <div className="flex flex-col gap-2 items-center p-6 md:p-8 w-full bg-white/5 md:bg-transparent rounded-lg md:rounded-none backdrop-blur-sm md:backdrop-blur-none">
               <MapPinned size={30} className="text-[#7E62F3] md:size-[35px]" />
-              <h3 className="text-xl md:text-2xl font-semibold">Location</h3>
+              <h3 className="text-xl md:text-2xl font-semibold">{t.location}</h3>
               <p className="text-lg md:text-xl">Bandung, Indonesia</p>
             </div>
           </Reveal>
@@ -79,7 +103,7 @@ const ContactPage = () => {
       {/* CTA Section */}
       <Reveal className="text-[#7E62F3] mt-20 md:mt-40 mb-[25px] px-[20px] md:px-[50px]">
         <h2 className="text-3xl md:text-5xl font-semibold text-center md:text-left">
-          Let's work together!
+          {t.cta}
         </h2>
       </Reveal>
     </PageTransition>

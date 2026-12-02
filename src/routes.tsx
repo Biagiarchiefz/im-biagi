@@ -34,13 +34,6 @@ export const routes: RouteRecord[] = [
           })),
       },
       {
-        path: "experience",
-        lazy: () =>
-          import("@/features/experience/ExperiencePage").then((m) => ({
-            Component: m.default,
-          })),
-      },
-      {
         path: "contact",
         lazy: () =>
           import("@/features/contact/ContactPage").then((m) => ({
