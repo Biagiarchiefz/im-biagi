@@ -5,6 +5,7 @@ import { cn } from "@/shared/lib/utils";
 import { useLanguage } from "@/shared/i18n/useLanguage";
 import type { Localized } from "@/shared/i18n/types";
 import type { ProjectFolder } from "@/features/projects/types/projectFolder";
+import Tape from "./Tape";
 
 const content: Localized<{ project: string; view: string; goTo: string }> = {
   en: { project: "Project", view: "View project", goTo: "Scroll to" },
@@ -88,16 +89,15 @@ const ProjectFolderCard = ({ folder, index, count, onTabClick, ref }: ProjectFol
           "w-[var(--tab-w)] left-[calc(var(--i)_*_(var(--tab-w)_-_14px))]",
           "bg-[var(--tab)] text-[var(--tab-ink)] font-mono text-[11px] md:text-sm font-bold uppercase tracking-[0.18em]",
           "[clip-path:polygon(14px_0,calc(100%_-_14px)_0,100%_100%,0_100%)]",
-          "transition-[filter] duration-200 hover:brightness-110",
           // clip-path memotong outline biasa, jadi fokus keyboard ditandai lewat garis bawah
           "focus-visible:outline-none focus-visible:underline focus-visible:underline-offset-4",
         )}
       >
         <span
           aria-hidden
-          className="transition-transform duration-500 group-hover/folder:rotate-90 motion-reduce:transition-none"
+          className="transition-transform duration-300 group-hover/folder:scale-125 motion-reduce:transition-none"
         >
-          ✦
+          #
         </span>
         {/* kata "PROJECT" disembunyikan di layar kecil agar semua tab muat satu baris */}
         <span className="hidden md:inline">{t.project}</span>
@@ -174,14 +174,8 @@ const ProjectFolderCard = ({ folder, index, count, onTabClick, ref }: ProjectFol
               className="w-full aspect-[25/12] object-cover object-top rounded-[3px] shadow-[0_12px_30px_rgba(0,0,0,0.45)]"
             />
             {/* Selotip di dua sudut atas */}
-            <span
-              aria-hidden
-              className="absolute -top-3 -left-3 h-6 w-20 md:w-24 -rotate-[30deg] bg-[#EDF0F7]/35 backdrop-blur-[2px] shadow-sm"
-            />
-            <span
-              aria-hidden
-              className="absolute -top-3 -right-3 h-6 w-20 md:w-24 rotate-[30deg] bg-[#EDF0F7]/35 backdrop-blur-[2px] shadow-sm"
-            />
+            <Tape side="left" />
+            <Tape side="right" />
           </div>
         </div>
       </div>

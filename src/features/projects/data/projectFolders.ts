@@ -36,3 +36,19 @@ export const toProjectFolder = (project: Project, index: number): ProjectFolder 
 });
 
 export const projectFolders: ProjectFolder[] = projects.map(toProjectFolder);
+
+/** Jumlah proyek terbaru yang tampil di beranda. */
+const RECENT_COUNT = 3;
+
+/**
+ * Proyek terbaru untuk beranda, urut dari yang paling baru.
+ * Asumsi: id makin besar = proyek makin baru (proyek baru selalu ditambahkan
+ * di akhir array `projects` dengan id berikutnya).
+ * `[...projects]` membuat salinan dulu, karena `.sort()` mengubah array aslinya.
+ * Warna dihitung ulang dari urutan baru, jadi palet beranda tetap
+ * ungu → mustard → charcoal.
+ */
+export const recentProjectFolders: ProjectFolder[] = [...projects]
+  .sort((a, b) => b.id - a.id)
+  .slice(0, RECENT_COUNT)
+  .map(toProjectFolder);

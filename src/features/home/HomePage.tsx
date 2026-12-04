@@ -13,7 +13,7 @@ import { lazy, Suspense } from "react";
 import { ClientOnly } from "vite-react-ssg";
 import Interested from "@/shared/components/Interested";
 import ProjectFolderStack from "@/features/projects/components/ProjectFolderStack";
-import { projectFolders } from "@/features/projects/data/projectFolders";
+import { recentProjectFolders } from "@/features/projects/data/projectFolders";
 import { Link } from "react-router";
 import { motion } from "motion/react";
 import { fadeIn } from "@/shared/animations/variants";
@@ -167,7 +167,7 @@ const HomePage = () => {
           </Reveal>
 
           <Reveal className="mt-12 md:mt-20">
-            <ProjectFolderStack folders={projectFolders.slice(0, 3)} />
+            <ProjectFolderStack folders={recentProjectFolders} />
           </Reveal>
         </div>
 

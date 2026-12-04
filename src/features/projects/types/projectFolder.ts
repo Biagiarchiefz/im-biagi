@@ -7,7 +7,7 @@ import type { Localized } from "@/shared/i18n/types";
  */
 export interface ProjectFolder {
   id: number;
-  /** angka di tab, mis. "01" → tampil "✦ PROJECT 01" */
+  /** angka di tab, mis. "01" → tampil "# PROJECT 01" */
   indexLabel: string;
   /** opsional, mis. "MAR 2, 2026". Kalau kosong, baris meta menampilkan tech stack. */
   date?: string;
