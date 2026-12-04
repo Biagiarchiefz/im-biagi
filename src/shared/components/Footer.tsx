@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import { useLanguage } from "@/shared/i18n/useLanguage";
+import { socials } from "@/shared/data/socials";
 
 const Footer = () => {
   const { lang } = useLanguage();
@@ -23,38 +24,17 @@ const Footer = () => {
       <div className="flex flex-col gap-6 md:gap-8">
         {/* Social Links */}
         <div className="flex flex-wrap gap-3 md:gap-5 text-base md:text-xl">
-          <Link
-            to="https://www.linkedin.com/in/biagiarchiefz/"
-            className="hover:underline underline-offset-4 transition-all"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Linkedin
-          </Link>
-          <Link
-            to="https://github.com/Biagiarchiefz"
-            className="hover:underline underline-offset-4 transition-all"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Github
-          </Link>
-          <Link
-            to="https://www.instagram.com/biagiarchiefz/"
-            className="hover:underline underline-offset-4 transition-all"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Instagram
-          </Link>
-          <Link
-            to="https://dribbble.com/Biagii"
-            className="hover:underline underline-offset-4 transition-all"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Dribbble
-          </Link>
+          {socials.map((social) => (
+            <Link
+              key={social.name}
+              to={social.url}
+              className="hover:underline underline-offset-4 transition-all"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {social.name}
+            </Link>
+          ))}
         </div>
 
         {/* Email Heading */}

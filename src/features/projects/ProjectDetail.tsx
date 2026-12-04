@@ -9,6 +9,7 @@ import Interested from "@/shared/components/Interested";
 import Reveal from "@/shared/components/Reveal";
 import Breadcrumbs from "@/shared/components/Breadcrumbs";
 import Seo from "@/shared/components/Seo";
+import FolderTab from "@/shared/components/FolderTab";
 import { useLanguage } from "@/shared/i18n/useLanguage";
 import type { Localized } from "@/shared/i18n/types";
 import { cn } from "@/shared/lib/utils";
@@ -313,16 +314,9 @@ const ProjectDetail = () => {
               deskripsi panjang di-scroll (hanya di layar md+). */}
           <Reveal className="md:sticky md:top-28">
             <aside aria-labelledby="tech-stack-heading">
-              <h2
-                id="tech-stack-heading"
-                className={cn(
-                  monoLabel,
-                  "flex h-9 w-fit items-center px-7 bg-[#7E62F3] text-[#EDF0F7]",
-                  "[clip-path:polygon(14px_0,calc(100%_-_14px)_0,100%_100%,0_100%)]",
-                )}
-              >
+              <FolderTab as="h2" id="tech-stack-heading">
                 # {t.techStack}
-              </h2>
+              </FolderTab>
 
               <div className="rounded-[5px] rounded-tl-none bg-[#1E1E24] ring-1 ring-white/5 shadow-[0_-6px_24px_rgba(0,0,0,0.35)] p-6">
                 <ul className="flex flex-wrap gap-2">
